@@ -3,7 +3,7 @@ export const app = {
   name: "Actionboard",
   tagline: "Organize your workflow with several agents under one platform.",
   version: "1.0.0",
-  released: "27 October 2026",
+  released: "1 December 2026",
 };
 
 // APK served through the actionboard-app-distribution CloudFront CDN (S3 bucket: actionboard-app-releases).
