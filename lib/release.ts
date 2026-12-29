@@ -3,11 +3,11 @@ export const app = {
   name: "Actionboard",
   tagline: "Organize your workflow with several agents under one platform.",
   version: "1.0.0",
-  released: "1 December 2026",
+  released: "29 December 2026",
 };
 
 // APK served through the actionboard-app-distribution CloudFront CDN (S3 bucket: actionboard-app-releases).
-export const APK_URL = "https://d15alclnvnjfrx.cloudfront.net/Actionboard.apk";
+export const APK_URL = "https://d15alclnvnjfrx.cloudfront.net/Actionboard-1.0.0-12.apk";
 
 // Feature showcase media on the same CDN. Files are cached as immutable, so upload a new -vN name to change them.
 export const showcaseMedia = {
